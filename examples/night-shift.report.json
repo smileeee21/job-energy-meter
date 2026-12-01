@@ -1,0 +1,122 @@
+{
+  "jobs": [
+    {
+      "id": "A",
+      "allocated_wh": 100,
+      "estimated_cny": 0.08,
+      "single_minutes": 10,
+      "overlap_minutes": 5,
+      "missing_minutes": 0,
+      "complete": false
+    },
+    {
+      "id": "B",
+      "allocated_wh": 50,
+      "estimated_cny": 0.04,
+      "single_minutes": 5,
+      "overlap_minutes": 5,
+      "missing_minutes": 30,
+      "complete": false
+    },
+    {
+      "id": "C",
+      "allocated_wh": 100,
+      "estimated_cny": 0.08,
+      "single_minutes": 10,
+      "overlap_minutes": 0,
+      "missing_minutes": 0,
+      "complete": true
+    }
+  ],
+  "segments": [
+    {
+      "start_minute": 29914070,
+      "end_minute": 29914075,
+      "job_ids": [],
+      "kind": "idle",
+      "meter_pair_index": 0,
+      "wh": 50
+    },
+    {
+      "start_minute": 29914075,
+      "end_minute": 29914080,
+      "job_ids": [
+        "A"
+      ],
+      "kind": "single",
+      "meter_pair_index": 0,
+      "wh": 50
+    },
+    {
+      "start_minute": 29914080,
+      "end_minute": 29914085,
+      "job_ids": [
+        "A"
+      ],
+      "kind": "single",
+      "meter_pair_index": 1,
+      "wh": 50
+    },
+    {
+      "start_minute": 29914085,
+      "end_minute": 29914090,
+      "job_ids": [
+        "A",
+        "B"
+      ],
+      "kind": "overlap",
+      "meter_pair_index": 1,
+      "wh": 50
+    },
+    {
+      "start_minute": 29914090,
+      "end_minute": 29914120,
+      "job_ids": [
+        "B"
+      ],
+      "kind": "long_gap",
+      "meter_pair_index": 2
+    },
+    {
+      "start_minute": 29914120,
+      "end_minute": 29914125,
+      "job_ids": [
+        "B"
+      ],
+      "kind": "single",
+      "meter_pair_index": 3,
+      "wh": 50
+    },
+    {
+      "start_minute": 29914125,
+      "end_minute": 29914130,
+      "job_ids": [],
+      "kind": "idle",
+      "meter_pair_index": 3,
+      "wh": 50
+    },
+    {
+      "start_minute": 29914130,
+      "end_minute": 29914140,
+      "job_ids": [
+        "C"
+      ],
+      "kind": "single",
+      "meter_pair_index": 4,
+      "wh": 100
+    }
+  ],
+  "meter_gaps": [
+    {
+      "start_minute": 29914090,
+      "end_minute": 29914120,
+      "reason": "long_gap",
+      "withheld_wh": 300
+    }
+  ],
+  "observed_positive_delta_wh": 700,
+  "allocated_wh": 250,
+  "idle_wh": 100,
+  "overlap_wh": 50,
+  "long_gap_wh": 300
+}
